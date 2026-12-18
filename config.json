@@ -1,0 +1,24 @@
+{
+  "defaultLang": "en",
+  "durationSec": 60,
+  "stopCharges": 3,
+  "stopDurationMs": 2500,
+  "overloadLastSec": 10,
+  "fakeStartElapsedSec": 30,
+  "promoCode": "DEMO99",
+  "ctaUrl": "https://t.me/",
+  "ranks": { "S": 380, "A": 260, "B": 150 },
+  "theme": {
+    "bg": "#0f141c",
+    "panel": "#171f2b",
+    "accent": "#f97316",
+    "ok": "#22c55e",
+    "bad": "#ef4444",
+    "warn": "#f59e0b"
+  },
+  "brandOverrides": {
+    "en": null,
+    "uk": null,
+    "ru": null
+  }
+}
