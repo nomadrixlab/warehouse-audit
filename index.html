@@ -487,7 +487,7 @@
       overloadLastSec: 10,
       fakeStartElapsedSec: 30,
       promoCode: "AUDIT15",
-      ctaUrl: "https://t.me/",
+      ctaUrl: "https://t.me/warehouse_audit_demo_bot",
       ranks: { S: 380, A: 260, B: 150 },
       theme: {
         bg: "#0f141c",
@@ -977,8 +977,14 @@
     });
 
     $("ctaBtn").addEventListener("click", () => {
-      if (tg) tg.openLink(CONFIG.ctaUrl);
-      else window.open(CONFIG.ctaUrl, "_blank");
+      const url = (CONFIG && CONFIG.ctaUrl) || "https://t.me/warehouse_audit_demo_bot";
+      if (tg && url.startsWith("https://t.me/") && tg.openTelegramLink) {
+        tg.openTelegramLink(url);
+      } else if (tg && tg.openLink) {
+        tg.openLink(url);
+      } else {
+        window.open(url, "_blank", "noopener,noreferrer");
+      }
     });
 
     window.addEventListener("keydown", e => {
