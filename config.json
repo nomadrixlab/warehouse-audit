@@ -6,8 +6,12 @@
   "overloadLastSec": 10,
   "fakeStartElapsedSec": 30,
   "promoCode": "DEMO99",
-  "ctaUrl": "https://t.me/",
-  "ranks": { "S": 380, "A": 260, "B": 150 },
+  "ctaUrl": "https://t.me/warehouse_audit_demo_bot",
+  "ranks": {
+    "S": 380,
+    "A": 260,
+    "B": 150
+  },
   "theme": {
     "bg": "#0f141c",
     "panel": "#171f2b",
